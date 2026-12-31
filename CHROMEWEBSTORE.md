@@ -118,6 +118,12 @@ https://github.com/XavierZhao1989/webtable-snap/issues
 **Homepage URL** [RECOMMENDED]
 https://github.com/XavierZhao1989/webtable-snap
 
+**Chrome Web Store Item ID**
+`meiknkkehihkffanjmafjechcjfakjmn`
+
+**Store Listing URL (live after approval)**
+https://chromewebstore.google.com/detail/meiknkkehihkffanjmafjechcjfakjmn
+
 ## Package Archive
 
 - Built via `./scripts/package-cws.sh`
@@ -127,7 +133,7 @@ https://github.com/XavierZhao1989/webtable-snap
 
 | Version | Date | Changes | Status |
 |---------|------|---------|--------|
-| 0.1.0 | 2026-12-31 | Initial MV3 release with on-demand permissions, transparent icon set, verified E2E, and CWS store assets | Ready to Submit |
+| 0.1.0 | 2026-12-31 | Initial MV3 release with on-demand permissions, transparent icon set, verified E2E, and CWS store assets | Submitted (Pending Review) |
 
 ## Review Notes
 
