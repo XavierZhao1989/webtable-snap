@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="cobalt-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#2563EB" />
+    </linearGradient>
+  </defs>
+
+  
+  <g id="badge-layer">
+    <path d="M 312,112 L 712,112 C 844,112 912,180 912,312 L 912,712 C 912,844 844,912 712,912 L 312,912 C 180,912 112,844 112,712 L 112,312 C 112,180 180,112 312,112 Z" fill="url(#cobalt-grad)" />
+  </g>
+
+  
+  <g id="table-grid-layer" fill="none" stroke="#FFFFFF" stroke-width="28" stroke-linecap="round" stroke-linejoin="round">
+    
+    <path d="M 314,254 L 710,254 Q 742,254 742,286 L 742,490 L 282,490 L 282,286 Q 282,254 314,254 Z" />
+    
+    <line x1="282" y1="372" x2="742" y2="372" />
+    
+    <line x1="435.33" y1="254" x2="435.33" y2="490" />
+    <line x1="588.67" y1="254" x2="588.67" y2="490" />
+  </g>
+
+  
+  <g id="emerald-row-layer" fill="#10B981">
+    
+    <path d="M 280,606 L 413,606 L 413,718 L 280,718 Q 260,718 260,698 L 260,626 Q 260,606 280,606 Z" />
+    
+    <rect x="435" y="606" width="154" height="112" />
+    
+    <path d="M 611,606 L 744,606 Q 764,606 764,626 L 764,698 Q 764,718 744,718 L 611,718 Z" />
+  </g>
+
+  
+  <g id="viewfinder-brackets-layer" fill="none" stroke="#FFFFFF" stroke-width="28" stroke-linecap="square" stroke-linejoin="miter">
+    
+    <path d="M 210,610 L 210,556 L 284,556" />
+    
+    <path d="M 740,556 L 814,556 L 814,610" />
+    
+    <path d="M 210,714 L 210,768 L 284,768" />
+    
+    <path d="M 740,768 L 814,768 L 814,714" />
+  </g>
+</svg>

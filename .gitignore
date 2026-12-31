@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.zip
+*.map
+.DS_Store
+.env
+.env.*
+LAUNCH-CHECKLIST.md

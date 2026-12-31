@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WebTable Snap</title>
+    <link rel="stylesheet" href="./src/popup/popup.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <div class="brand">
+          <span class="logo">⊞</span>
+          <div>
+            <h1>WebTable Snap</h1>
+            <p id="subtitle" class="subtitle">Local table &amp; list extractor</p>
+          </div>
+        </div>
+        <div class="header-actions">
+          <button id="langToggle" class="btn-ghost" type="button" title="Switch language">中文</button>
+          <button id="rescanBtn" class="btn-ghost" type="button" title="Rescan page">↻</button>
+        </div>
+      </header>
+
+      <section id="statusBar" class="status-bar">Scanning current tab…</section>
+
+      <section id="datasetList" class="dataset-list" aria-label="Detected tables and lists"></section>
+
+      <section id="previewSection" class="preview-section hidden">
+        <div class="preview-header">
+          <span id="previewMeta" class="preview-meta"></span>
+          <label class="toggle-safe">
+            <input id="sanitizeFormula" type="checkbox" checked />
+            <span id="sanitizeLabel">Safe CSV</span>
+          </label>
+        </div>
+        <div class="preview-table-wrap">
+          <table id="previewTable" class="preview-table"></table>
+        </div>
+
+        <div class="actions-grid">
+          <button id="copyCsvBtn" class="btn-primary" type="button">Copy CSV</button>
+          <button id="copyMdBtn" class="btn-secondary" type="button">Copy Markdown</button>
+          <button id="copyJsonBtn" class="btn-secondary" type="button">Copy JSON</button>
+          <button id="copyTsvBtn" class="btn-secondary" type="button">Copy TSV (Excel)</button>
+        </div>
+
+        <div class="download-row">
+          <button id="dlCsvBtn" class="btn-outline" type="button">Download .csv</button>
+          <button id="dlJsonBtn" class="btn-outline" type="button">Download .json</button>
+        </div>
+      </section>
+
+      <footer class="pro-banner">
+        <div>
+          <strong id="proTitle">Pro (Coming Soon)</strong>
+          <span id="proDesc">Multi-page auto-pagination &amp; native .xlsx batch export</span>
+        </div>
+        <button id="proNotifyBtn" class="btn-pro" type="button">Notify Me</button>
+      </footer>
+    </div>
+    <script type="module" src="./src/popup/popup.ts"></script>
+  </body>
+</html>
